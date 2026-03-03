@@ -1,0 +1,24 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "Working on the GitHubActions using nodejs, express and also deploy the application on docker container Write the Dockerfile and Docker-compose",
+  "homepage": "https://github.com/akbardevops/nodejs_githubactions#readme",
+  "bugs": {
+    "url": "https://github.com/akbardevops/nodejs_githubactions/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akbardevops/nodejs_githubactions.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
+
